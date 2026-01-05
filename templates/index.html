@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ML Prediction App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>ML Prediction Web App</h2>
+
+    <form action="/predict" method="post">
+
+        <input type="number" step="any" name="f1" placeholder="Feature 1" required>
+        <input type="number" step="any" name="f2" placeholder="Feature 2" required>
+        <input type="number" step="any" name="f3" placeholder="Feature 3" required>
+        <input type="number" step="any" name="f4" placeholder="Feature 4" required>
+        <input type="number" step="any" name="f5" placeholder="Feature 5" required>
+
+        <input type="number" step="any" name="f6" placeholder="Feature 6" required>
+        <input type="number" step="any" name="f7" placeholder="Feature 7" required>
+        <input type="number" step="any" name="f8" placeholder="Feature 8" required>
+        <input type="number" step="any" name="f9" placeholder="Feature 9" required>
+        <input type="number" step="any" name="f10" placeholder="Feature 10" required>
+
+        <input type="number" step="any" name="f11" placeholder="Feature 11" required>
+        <input type="number" step="any" name="f12" placeholder="Feature 12" required>
+        <input type="number" step="any" name="f13" placeholder="Feature 13" required>
+        <input type="number" step="any" name="f14" placeholder="Feature 14" required>
+        <input type="number" step="any" name="f15" placeholder="Feature 15" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction_text %}
+        <div class="result">{{ prediction_text }}</div>
+    {% endif %}
+</div>
+
+</body>
+</html>
